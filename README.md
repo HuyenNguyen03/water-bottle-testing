@@ -19,7 +19,7 @@ Chức năng sản phẩm (rò rỉ, dung tích, chất lượng nước)
 
 🧪 Test Coverage
 
-Dự án bao gồm 50+ test case, được phân loại theo:
+Dự án bao gồm 62 test case, được phân loại theo:
 
 UI Testing: màu sắc, font chữ, nhãn mác, mã vạch
 
